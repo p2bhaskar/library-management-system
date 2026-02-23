@@ -127,7 +127,7 @@ export default function LoginPage() {
                 {loading ? <Loader size={14} className="spin" /> : 'Sign In'}
               </button>
               <p style={{ textAlign: 'center', color: 'var(--text-muted)', fontSize: 12 }}>
-                Admin: PRN = <code>ADMIN</code>, Password = <code>admin123</code>
+                Admin: PRN = <code>demo_admin</code>, Password = <code>demo_admin</code>
               </p>
             </form>
           ) : (
